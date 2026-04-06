@@ -1,2 +1,2 @@
 # Delta-demo1
-This is the first demo1
+This is the first demo for Git &amp; Gitup.
